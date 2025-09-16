@@ -1,0 +1,85 @@
+body {
+    background-color: #241d1c;
+    color: #ffffff;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+h1 {
+    text-align: left;
+    font-weight: bold;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background: #ffcc66;
+    width: 100%; 
+    margin: 30px 0;
+    opacity: 0.5;
+}
+
+.choices input[type="radio"] {
+    display: none;
+}
+
+.choices .box {
+    display: inline-block;
+    padding: 8px 16px;
+    margin: 8px 4px;
+    background-color: transparent;
+    color: #ffcc66;
+    border: 1px solid #ffcc66;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+.choices .box:hover {
+    background-color: #ffcc66;
+    color: #241d1c;
+}
+
+.choices input[type="radio"]:checked + .box {
+    background-color: #ffcc66;
+    color: #241d1c;
+    border-color: #ffcc66;
+}
+
+a{
+    color: #ffcc00;
+    text-decoration: none; 
+}
+h3:hover {
+    color:#ffcc00;
+    cursor: pointer; 
+}
+.pagination {
+    text-align: center;
+    margin: 40px 0;
+}
+.pagination a, .pagination span {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 0px 4px;
+    border-radius: 6px;
+    color: #ffffff;
+    background-color: #3b302f;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.pagination a:hover {
+    background-color: #ffcc00;
+    color: #241d1c;
+}
+
+.pagination a.active {
+    background-color: #ffcc00;
+    color: #241d1c;
+}
